@@ -1,0 +1,26 @@
+###
+GET http://localhost:4004/odata/v4/school/Studenttables
+
+###
+POST http://localhost:4004/odata/v4/school/Studenttables
+Content-Type: application/json
+
+{
+      "student_id": "S0012",
+      "student_name": "Vidhyapathi",
+      "student_class": "10A"
+    }
+
+###
+PATCH http://localhost:4004/odata/v4/school/Studenttables(student_id='S0011')
+Content-Type: application/json
+
+{
+      "student_id": "S0011",
+      "student_name": "Gokul P",
+      "student_class": "10A"
+    }
+
+    
+###
+DELETE  http://localhost:4004/odata/v4/school/Studenttables(student_id='S0012')
